@@ -13,7 +13,7 @@
    (the server keeps count, play_time.sql). The apps have the same game
    written natively (Kotlin + OpenGL on Android, Swift + SceneKit on
    iPhone, iPad and Mac) - the rules here and there are kept the same. */
-:root{ --ink:#FBF8F2; --soft:#A0A7D4; }
+:root{ --ink:#F6F6F7; --soft:#A0A7D4; }
 *{box-sizing:border-box}
 html,body{margin:0;height:100%;background:#110E18;color:var(--ink);font:16px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow:hidden;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
 #c{position:fixed;inset:0;width:100%;height:100%;display:block}
@@ -22,7 +22,7 @@ html,body{margin:0;height:100%;background:#110E18;color:var(--ink);font:16px/1.4
 .chip{padding:6px 12px;border-radius:999px;background:rgba(10,12,30,.55);border:1px solid rgba(255,255,255,.12);font-weight:800;font-size:.9rem;white-space:nowrap;backdrop-filter:blur(6px);font-variant-numeric:tabular-nums}
 .chip.warn{background:#AA6E13}
 .sp{flex:1}
-.ibtn{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:rgba(10,12,30,.55);border:1px solid rgba(255,255,255,.12);color:#FDFCF9;text-decoration:none;font-size:1.05rem;cursor:pointer;padding:0}
+.ibtn{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:rgba(10,12,30,.55);border:1px solid rgba(255,255,255,.12);color:#FBFBFB;text-decoration:none;font-size:1.05rem;cursor:pointer;padding:0}
 .over{position:fixed;inset:0;z-index:6;display:grid;place-items:center;background:rgba(5,6,18,.45);padding:20px}
 .over[hidden]{display:none}
 .card{max-width:430px;width:100%;text-align:center;padding:28px 22px 24px;border-radius:24px;background:rgba(16,18,42,.92);border:1px solid rgba(255,255,255,.12);box-shadow:0 30px 80px -30px #110E18}
@@ -31,13 +31,13 @@ html,body{margin:0;height:100%;background:#110E18;color:var(--ink);font:16px/1.4
 .how{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0 6px;text-align:left}
 .how div{background:rgba(255,255,255,.06);border-radius:12px;padding:8px 10px;font-size:.84rem;color:var(--soft)}
 .how b{color:var(--ink);display:block;font-size:.9rem}
-.btn{border:0;border-radius:16px;padding:14px 26px;font:800 1.1rem system-ui,sans-serif;cursor:pointer;background:linear-gradient(90deg,#E6941A,#E6941A);color:#FDFCF9;margin:10px 4px 0;box-shadow:0 10px 24px -10px #C272BA}
+.btn{border:0;border-radius:16px;padding:14px 26px;font:800 1.1rem system-ui,sans-serif;cursor:pointer;background:linear-gradient(90deg,#E6941A,#E6941A);color:#FBFBFB;margin:10px 4px 0;box-shadow:0 10px 24px -10px #C272BA}
 .btn.ghost{background:rgba(255,255,255,.12);box-shadow:none}
 .btn[disabled]{opacity:.5;cursor:default}
 .big{font-size:3rem;font-weight:900;margin:2px 0;font-variant-numeric:tabular-nums}
 .row{display:flex;justify-content:center;gap:18px;margin:6px 0 2px;color:var(--soft);font-size:.9rem}
 .row b{color:var(--ink);display:block;font-size:1.2rem}
-.newbest{display:inline-block;margin-top:6px;padding:4px 12px;border-radius:999px;background:linear-gradient(90deg,#E6941A,#E6941A);color:#FDFCF9;font-weight:800;font-size:.85rem}
+.newbest{display:inline-block;margin-top:6px;padding:4px 12px;border-radius:999px;background:linear-gradient(90deg,#E6941A,#E6941A);color:#FBFBFB;font-weight:800;font-size:.85rem}
 .small{font-size:.8rem !important;margin-top:14px !important}
 #zone{position:fixed;left:0;right:0;top:26%;z-index:4;text-align:center;pointer-events:none;opacity:0;transition:opacity .4s;font-weight:900;font-size:clamp(1.4rem,4vw,2.4rem);text-shadow:0 4px 24px rgba(0,0,0,.6)}
 #zone small{display:block;font-size:.45em;font-weight:700;color:var(--soft);letter-spacing:.2em;text-transform:uppercase}
@@ -58,7 +58,7 @@ html body::before{display:none!important}
 { "imports": { "three": "./lib/three/three.module.min.js", "three/addons/": "./lib/three/addons/" } }
 </script>
 <link rel="stylesheet" href="https://civilinitiatives.org/glass.css?b=20261102a">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..700&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap"><link rel="stylesheet" href="https://chausima.com/type.css?v=1"><script src="https://chausima.com/skicons.js?v=1" defer></script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"><link rel="stylesheet" href="https://chausima.com/type.css?v=2"><script src="https://chausima.com/skicons.js?v=1" defer></script>
 </head>
 <body>
 <canvas id="c" aria-label="Rocket Rush game"></canvas>
