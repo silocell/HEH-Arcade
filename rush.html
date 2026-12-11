@@ -13,41 +13,41 @@
    (the server keeps count, play_time.sql). The apps have the same game
    written natively (Kotlin + OpenGL on Android, Swift + SceneKit on
    iPhone, iPad and Mac) - the rules here and there are kept the same. */
-:root{ --ink:#eef1ff; --soft:#a5adcf; }
+:root{ --ink:#FBF8F2; --soft:#A0A7D4; }
 *{box-sizing:border-box}
-html,body{margin:0;height:100%;background:#070816;color:var(--ink);font:16px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow:hidden;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;background:#110E18;color:var(--ink);font:16px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow:hidden;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
 #c{position:fixed;inset:0;width:100%;height:100%;display:block}
 .top{position:fixed;left:0;right:0;top:0;z-index:7;display:flex;align-items:center;gap:8px;padding:calc(10px + env(safe-area-inset-top)) 14px 10px;pointer-events:none}
 .top > *{pointer-events:auto}
 .chip{padding:6px 12px;border-radius:999px;background:rgba(10,12,30,.55);border:1px solid rgba(255,255,255,.12);font-weight:800;font-size:.9rem;white-space:nowrap;backdrop-filter:blur(6px);font-variant-numeric:tabular-nums}
-.chip.warn{background:#b45309}
+.chip.warn{background:#AA6E13}
 .sp{flex:1}
-.ibtn{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:rgba(10,12,30,.55);border:1px solid rgba(255,255,255,.12);color:#fff;text-decoration:none;font-size:1.05rem;cursor:pointer;padding:0}
+.ibtn{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:rgba(10,12,30,.55);border:1px solid rgba(255,255,255,.12);color:#FDFCF9;text-decoration:none;font-size:1.05rem;cursor:pointer;padding:0}
 .over{position:fixed;inset:0;z-index:6;display:grid;place-items:center;background:rgba(5,6,18,.45);padding:20px}
 .over[hidden]{display:none}
-.card{max-width:430px;width:100%;text-align:center;padding:28px 22px 24px;border-radius:24px;background:rgba(16,18,42,.92);border:1px solid rgba(255,255,255,.12);box-shadow:0 30px 80px -30px #000}
-.card h1{margin:0 0 4px;font-size:2.3rem;letter-spacing:-.02em;background:linear-gradient(90deg,#fbbf24,#f472b6,#a78bfa,#38bdf8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.card{max-width:430px;width:100%;text-align:center;padding:28px 22px 24px;border-radius:24px;background:rgba(16,18,42,.92);border:1px solid rgba(255,255,255,.12);box-shadow:0 30px 80px -30px #110E18}
+.card h1{margin:0 0 4px;font-size:2.3rem;letter-spacing:-.02em;background:linear-gradient(90deg,#E9A136,#D294CC,#A0A9E5,#5D6DD3);-webkit-background-clip:text;background-clip:text;color:transparent}
 .card p{color:var(--soft);margin:6px 0}
 .how{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0 6px;text-align:left}
 .how div{background:rgba(255,255,255,.06);border-radius:12px;padding:8px 10px;font-size:.84rem;color:var(--soft)}
 .how b{color:var(--ink);display:block;font-size:.9rem}
-.btn{border:0;border-radius:16px;padding:14px 26px;font:800 1.1rem system-ui,sans-serif;cursor:pointer;background:linear-gradient(90deg,#f59e0b,#ec4899);color:#fff;margin:10px 4px 0;box-shadow:0 10px 24px -10px #ec4899}
+.btn{border:0;border-radius:16px;padding:14px 26px;font:800 1.1rem system-ui,sans-serif;cursor:pointer;background:linear-gradient(90deg,#E6941A,#E6941A);color:#FDFCF9;margin:10px 4px 0;box-shadow:0 10px 24px -10px #C272BA}
 .btn.ghost{background:rgba(255,255,255,.12);box-shadow:none}
 .btn[disabled]{opacity:.5;cursor:default}
 .big{font-size:3rem;font-weight:900;margin:2px 0;font-variant-numeric:tabular-nums}
 .row{display:flex;justify-content:center;gap:18px;margin:6px 0 2px;color:var(--soft);font-size:.9rem}
 .row b{color:var(--ink);display:block;font-size:1.2rem}
-.newbest{display:inline-block;margin-top:6px;padding:4px 12px;border-radius:999px;background:linear-gradient(90deg,#f59e0b,#ec4899);color:#fff;font-weight:800;font-size:.85rem}
+.newbest{display:inline-block;margin-top:6px;padding:4px 12px;border-radius:999px;background:linear-gradient(90deg,#E6941A,#E6941A);color:#FDFCF9;font-weight:800;font-size:.85rem}
 .small{font-size:.8rem !important;margin-top:14px !important}
 #zone{position:fixed;left:0;right:0;top:26%;z-index:4;text-align:center;pointer-events:none;opacity:0;transition:opacity .4s;font-weight:900;font-size:clamp(1.4rem,4vw,2.4rem);text-shadow:0 4px 24px rgba(0,0,0,.6)}
 #zone small{display:block;font-size:.45em;font-weight:700;color:var(--soft);letter-spacing:.2em;text-transform:uppercase}
 #pop{position:fixed;left:0;right:0;top:40%;z-index:4;text-align:center;pointer-events:none;opacity:0;transition:opacity .3s,transform .6s;font-weight:900;font-size:clamp(1.1rem,3vw,1.7rem);text-shadow:0 3px 16px rgba(0,0,0,.7)}
-#hold{position:fixed;left:0;right:0;bottom:calc(26px + env(safe-area-inset-bottom));z-index:4;text-align:center;color:var(--soft);font-weight:700;pointer-events:none;transition:opacity .5s;text-shadow:0 2px 10px #000}
-#nogl{position:fixed;inset:0;display:grid;place-items:center;z-index:9;background:#070816;text-align:center;padding:24px}
+#hold{position:fixed;left:0;right:0;bottom:calc(26px + env(safe-area-inset-bottom));z-index:4;text-align:center;color:var(--soft);font-weight:700;pointer-events:none;transition:opacity .5s;text-shadow:0 2px 10px #110E18}
+#nogl{position:fixed;inset:0;display:grid;place-items:center;z-index:9;background:#110E18;text-align:center;padding:24px}
 #nogl[hidden]{display:none}
 @media (prefers-reduced-motion:reduce){ #zone,#pop{transition:none} }
 /* the shared Launchpad glass look is for pages, not this game: keep the game's own dark cards and a clear top bar */
-html body .over > .card{background:rgba(16,18,42,.94)!important;border:1px solid rgba(255,255,255,.12)!important;box-shadow:0 30px 80px -30px #000!important;color:var(--ink);-webkit-backdrop-filter:none!important;backdrop-filter:none!important;border-radius:24px!important}
+html body .over > .card{background:rgba(16,18,42,.94)!important;border:1px solid rgba(255,255,255,.12)!important;box-shadow:0 30px 80px -30px #110E18!important;color:var(--ink);-webkit-backdrop-filter:none!important;backdrop-filter:none!important;border-radius:24px!important}
 html body .top{background:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;border:0!important;box-shadow:none!important}
 html body::before{display:none!important}
 </style>
@@ -58,30 +58,31 @@ html body::before{display:none!important}
 { "imports": { "three": "./lib/three/three.module.min.js", "three/addons/": "./lib/three/addons/" } }
 </script>
 <link rel="stylesheet" href="https://civilinitiatives.org/glass.css?b=20261102a">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..700&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap"><link rel="stylesheet" href="https://chausima.com/type.css?v=1"><script src="https://chausima.com/skicons.js?v=1" defer></script>
 </head>
 <body>
 <canvas id="c" aria-label="Rocket Rush game"></canvas>
 <div class="top">
   <span class="chip" id="distChip">0 m</span>
-  <span class="chip" id="starChip">⭐ 0</span>
+  <span class="chip" id="starChip"><svg class="ico-i" viewBox="0 0 24 24" width="1.15em" height="1.15em" style="vertical-align:-.18em;flex:none" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4l2.4 5 5.4.7-4 3.8 1 5.4L12 16.3 7.2 18.9l1-5.4-4-3.8 5.4-.7z"/></svg> 0</span>
   <span class="chip" id="puChip" hidden></span>
   <div class="sp"></div>
-  <span class="chip" id="timeChip" title="Play time">⏱️ …</span>
-  <button class="ibtn" id="mute" type="button" aria-label="Sound on or off">🔊</button>
-  <a class="ibtn" id="close" href="https://arcade.civilinitiatives.org/" aria-label="Back to the Arcade">✕</a>
+  <span class="chip" id="timeChip" title="Play time"><svg class="ico-i" viewBox="0 0 24 24" width="1.15em" height="1.15em" style="vertical-align:-.18em;flex:none" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg> …</span>
+  <button class="ibtn" id="mute" type="button" aria-label="Sound on or off"><svg class="ico-i" viewBox="0 0 24 24" width="1.15em" height="1.15em" style="vertical-align:-.18em;flex:none" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 17.5V5.5l10-2v12"/><circle cx="6.5" cy="17.5" r="2.5"/><circle cx="16.5" cy="15.5" r="2.5"/></svg></button>
+  <a class="ibtn" id="close" href="https://arcade.civilinitiatives.org/" aria-label="Back to the Arcade"><svg class="ico-i" viewBox="0 0 24 24" width="1.15em" height="1.15em" style="vertical-align:-.18em;flex:none" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></a>
 </div>
 <div id="zone"></div>
 <div id="pop"></div>
 <div id="hold" hidden>Drag to steer · or use the arrow keys</div>
 
 <div class="over" id="start"><div class="card">
-  <h1>🚀 Rocket Rush</h1>
+  <h1><svg class="ico-i" viewBox="0 0 24 24" width="1.15em" height="1.15em" style="vertical-align:-.18em;flex:none" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.8c3.2 2.4 4.6 6 4 10.2H8c-.6-4.2.8-7.8 4-10.2z"/><circle cx="12" cy="8.5" r="1.6"/><path d="M8 13l-2.8 3.4 3.3-.6M16 13l2.8 3.4-3.3-.6M10.4 16.5l1.6 4 1.6-4"/></svg> Rocket Rush</h1>
   <p>Fly as far as you can through space.</p>
   <div class="how">
     <div><b>Steer</b>Drag your finger, move the mouse, or use the arrow keys / WASD.</div>
-    <div><b>⭐ Stars</b>are worth 5 points each.</div>
-    <div><b>⚡ Zappers, 🪨 rocks, 🧱 walls</b>end your run. Fly through the gaps!</div>
-    <div><b>Power-ups</b>🛡 shield · 🧲 magnet · 🔥 boost</div>
+    <div><b><svg class="ico-i" viewBox="0 0 24 24" width="1.15em" height="1.15em" style="vertical-align:-.18em;flex:none" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4l2.4 5 5.4.7-4 3.8 1 5.4L12 16.3 7.2 18.9l1-5.4-4-3.8 5.4-.7z"/></svg> Stars</b>are worth 5 points each.</div>
+    <div><b><svg class="ico-i" viewBox="0 0 24 24" width="1.15em" height="1.15em" style="vertical-align:-.18em;flex:none" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21a6 6 0 0 0 6-6c0-4-3-6-3.5-9.5C12 7 10.5 9.5 10.8 12 9.5 11 9 9.8 9 8.5 7 10 6 12.5 6 15a6 6 0 0 0 6 6z"/></svg> Zappers, <svg class="ico-i" viewBox="0 0 24 24" width="1.15em" height="1.15em" style="vertical-align:-.18em;flex:none" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17.5l2.5-7 5-3.5 5.5 2 3 8.5z"/><path d="M9 11l3 2.5 3.5-1"/></svg> rocks, <svg class="ico-i" viewBox="0 0 24 24" width="1.15em" height="1.15em" style="vertical-align:-.18em;flex:none" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l8 4v9l-8 4-8-4v-9z"/><path d="M4 7.5l8 4 8-4M12 11.5v9"/></svg> walls</b>end your run. Fly through the gaps!</div>
+    <div><b>Power-ups</b><svg class="ico-i" viewBox="0 0 24 24" width="1.15em" height="1.15em" style="vertical-align:-.18em;flex:none" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg> shield · <svg class="ico-i" viewBox="0 0 24 24" width="1.15em" height="1.15em" style="vertical-align:-.18em;flex:none" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20L15 9M13 7l4 4M17.5 3.5v3M16 5h3M20 9.5v2M19 10.5h2"/></svg> magnet · <svg class="ico-i" viewBox="0 0 24 24" width="1.15em" height="1.15em" style="vertical-align:-.18em;flex:none" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21a6 6 0 0 0 6-6c0-4-3-6-3.5-9.5C12 7 10.5 9.5 10.8 12 9.5 11 9 9.8 9 8.5 7 10 6 12.5 6 15a6 6 0 0 0 6 6z"/></svg> boost</div>
   </div>
   <p id="best"></p>
   <button type="button" class="btn" id="go">Play</button>
@@ -106,7 +107,7 @@ html body::before{display:none!important}
   <p class="small">Earn pence with right answers in HWL Learning. Free time comes back tomorrow.</p>
 </div></div>
 
-<div id="nogl" hidden><div><div style="font-size:56px">🚀</div><h2>Rocket Rush needs 3D graphics</h2><p style="color:#a5adcf">This browser or device has 3D (WebGL) switched off. Try another browser, or turn on hardware acceleration.</p><a class="btn" href="https://arcade.civilinitiatives.org/" style="display:inline-block;text-decoration:none">Back to the Arcade</a></div></div>
+<div id="nogl" hidden><div><div style="font-size:56px"><svg class="ico-i" viewBox="0 0 24 24" width="1.15em" height="1.15em" style="vertical-align:-.18em;flex:none" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.8c3.2 2.4 4.6 6 4 10.2H8c-.6-4.2.8-7.8 4-10.2z"/><circle cx="12" cy="8.5" r="1.6"/><path d="M8 13l-2.8 3.4 3.3-.6M16 13l2.8 3.4-3.3-.6M10.4 16.5l1.6 4 1.6-4"/></svg></div><h2>Rocket Rush needs 3D graphics</h2><p style="color:#A0A7D4">This browser or device has 3D (WebGL) switched off. Try another browser, or turn on hardware acceleration.</p><a class="btn" href="https://arcade.civilinitiatives.org/" style="display:inline-block;text-decoration:none">Back to the Arcade</a></div></div>
 
 <script type="module">
 import * as THREE from "three";
@@ -307,7 +308,7 @@ var sfx = {
     var now = performance.now(); combo = now - comboAt < 900 ? Math.min(combo + 1, 12) : 0; comboAt = now;
     var f = 880 * Math.pow(2, Math.min(combo, 12) / 12);
     tone(f, .12, "triangle", .07); tone(f * 2, .18, "sine", .03, 0, actx && actx.currentTime + .05);
-    if (combo >= 4 && combo % 2 === 0) pop("⭐ Combo x" + (combo + 1) + "!", "#fde047");
+    if (combo >= 4 && combo % 2 === 0) pop("⭐ Combo x" + (combo + 1) + "!", "#ECB158");
   },
   power: function(){ audioOn(); if (!actx) return; var t = actx.currentTime; [0, 4, 7, 12].forEach(function(n, i){ tone(mtof(72 + n), .14, "square", .045, 0, t + i * .06); }); buzz(25); },
   shield: function(){ audioOn(); tone(300, .35, "sawtooth", .07, 90); noise(.3, .12, "lowpass", 2500, 300); buzz(60); },
@@ -674,12 +675,12 @@ function nearMiss(t){
 function closeCall(){
   var now = performance.now(); if (now - closeAt < 500) return; closeAt = now;
   closeCalls++; sfx.close(); buzz(15);
-  pop(closeCalls % 5 === 0 ? "😮 " + closeCalls + " close calls!" : "Close call!", "#a5f3fc");
+  pop(closeCalls % 5 === 0 ? "😮 " + closeCalls + " close calls!" : "Close call!", "#B6BDEB");
 }
 
 var popTimer = 0;
 function pop(txt, col){
-  var el = $("pop"); el.textContent = txt; el.style.color = col || "#fde68a";
+  var el = $("pop"); el.textContent = txt; el.style.color = col || "#F3CD94";
   el.style.transition = "none"; el.style.opacity = 1; el.style.transform = "translateY(0)";
   void el.offsetWidth; el.style.transition = "";
   clearTimeout(popTimer); popTimer = setTimeout(function(){ el.style.opacity = 0; el.style.transform = "translateY(-30px)"; }, 700);
@@ -694,7 +695,7 @@ function hit(t){
     shieldOn = false; invulnT = 1.2; shake = .45; sfx.shield();
     burst(R.x, R.y, dist, 0x60a5fa, 40, 10);
     if (t.k === "rock" || t.k === "zap") { t.dead = true; burst(t.x, t.y, t.z, 0x9ca3af, 30, 8); }
-    pop("🛡 Shield saved you!", "#93c5fd");
+    pop("🛡 Shield saved you!", "#A8B1E8");
     updatePu();
     return;
   }
@@ -740,9 +741,9 @@ function updatePu(){
 }
 function grab(p){
   sfx.power(); burst(p.x, p.y, p.z, p.type === "shield" ? 0x60a5fa : p.type === "magnet" ? 0xf472b6 : 0xf97316, 40, 8);
-  if (p.type === "shield") { shieldOn = true; pop("🛡 Shield!", "#93c5fd"); }
-  if (p.type === "magnet") { magnetT = 8; pop("🧲 Magnet!", "#f9a8d4"); }
-  if (p.type === "boost")  { boostT = 3; pop("🔥 Boost!", "#fdba74"); sfx.whoosh(); }
+  if (p.type === "shield") { shieldOn = true; pop("🛡 Shield!", "#A8B1E8"); }
+  if (p.type === "magnet") { magnetT = 8; pop("🧲 Magnet!", "#E4BDE0"); }
+  if (p.type === "boost")  { boostT = 3; pop("🔥 Boost!", "#F1C480"); sfx.whoosh(); }
   updatePu();
 }
 

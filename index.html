@@ -14,18 +14,18 @@ if ((/^lab\./i.test(location.hostname) || /^\/HEH-(Homework|Launchpad)-Lab(\/|$)
 <style>
 /* The Arcade: games that are just for fun - no questions, no server.
    Best scores stay on this device (localStorage, keys hl.arc.*). */
-:root{ --bg:#f3f5fb; --card:#fff; --ink:#151a2d; --soft:#5b6380; --rule:#e2e6f2; --bar:#141a33; --acc:#db2777; }
-@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){ --bg:#0e1120; --card:#171b2e; --ink:#e7eaf6; --soft:#9aa3c2; --rule:#272d47; --bar:#0a0d1a; } }
-:root[data-theme="dark"]{ --bg:#0e1120; --card:#171b2e; --ink:#e7eaf6; --soft:#9aa3c2; --rule:#272d47; --bar:#0a0d1a; }
+:root{ --bg:#FBF8F3; --card:#FDFCF9; --ink:#14172E; --soft:#485293; --rule:#E0E3F4; --bar:#151932; --acc:#AF53A6; }
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){ --bg:#0E1020; --card:#151930; --ink:#E7E9F6; --soft:#9198CB; --rule:#22284C; --bar:#0A0C1A; } }
+:root[data-theme="dark"]{ --bg:#0E1020; --card:#151930; --ink:#E7E9F6; --soft:#9198CB; --rule:#22284C; --bar:#0A0C1A; }
 *{box-sizing:border-box} html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh}
-.labbar{display:none;background:#7c3aed;color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-align:center;padding:5px 12px;text-transform:uppercase}
+.labbar{display:none;background:#BE69B6;color:#FDFCF9;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-align:center;padding:5px 12px;text-transform:uppercase}
 html.lab .labbar{display:block}
-.top{background:var(--bar);color:#fff;display:flex;align-items:center;gap:12px;padding:12px 18px}
+.top{background:var(--bar);color:#FDFCF9;display:flex;align-items:center;gap:12px;padding:12px 18px}
 .top b{font-size:1.15rem} .top .sp{flex:1}
-.xbtn{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;
+.xbtn{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.14);color:#FDFCF9;
   font:700 22px/1 system-ui,sans-serif;text-decoration:none;border:2px solid rgba(255,255,255,.35);flex:none;cursor:pointer}
-.xbtn:hover{background:rgba(255,255,255,.26)} .xbtn:focus-visible{outline:3px solid #fde68a;outline-offset:2px}
+.xbtn:hover{background:rgba(255,255,255,.26)} .xbtn:focus-visible{outline:3px solid #F3CD94;outline-offset:2px}
 main{max-width:980px;margin:0 auto;padding:22px 16px 60px}
 h1{margin:0 0 4px} .muted{color:var(--soft);margin:0 0 18px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
@@ -38,7 +38,7 @@ h1{margin:0 0 4px} .muted{color:var(--soft);margin:0 0 18px}
 .stage.on{display:flex}
 .hud{display:flex;gap:16px;align-items:center;font-weight:700;width:100%;max-width:520px;justify-content:space-between}
 .hud button{font:inherit;font-size:.9rem;padding:6px 12px;border-radius:10px;border:1px solid var(--rule);background:var(--card);color:var(--ink);cursor:pointer}
-canvas{background:#0b1022;border-radius:14px;max-width:100%;touch-action:none;display:block}
+canvas{background:#0D0F20;border-radius:14px;max-width:100%;touch-action:none;display:block}
 .help{color:var(--soft);font-size:.9rem;text-align:center;max-width:520px;margin:0}
 .pad{display:none;gap:8px} .pad button{width:64px;height:54px;font-size:1.4rem;border-radius:12px;border:1px solid var(--rule);background:var(--card);color:var(--ink)}
 @media (pointer:coarse){ .pad.show{display:flex} }
@@ -48,19 +48,20 @@ canvas{background:#0b1022;border-radius:14px;max-width:100%;touch-action:none;di
 <script src="https://civilinitiatives.org/games-gate.js?b=20261027h" data-kind="fun"></script>
 <script src="https://civilinitiatives.org/earn.js?b=20261028b"></script>
 <link rel="stylesheet" href="https://civilinitiatives.org/glass.css?b=20261102a">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..700&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap"><link rel="stylesheet" href="https://chausima.com/type.css?v=1"><script src="https://chausima.com/skicons.js?v=1" defer></script>
 </head>
 <body>
 <div class="labbar">Lab - things here are being tried out</div>
-<div class="top"><b>🕹️ Arcade</b><div class="sp"></div><a class="xbtn" id="close" href="https://civilinitiatives.org/" title="Back to the Launchpad" aria-label="Close and go back to the Launchpad">✕</a></div>
+<div class="top"><b><svg class="ico-i" viewBox="0 0 24 24" width="1.15em" height="1.15em" style="vertical-align:-.18em;flex:none" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="15" width="16" height="5.5" rx="2"/><path d="M12 15V9"/><circle cx="12" cy="6.5" r="2.6"/><path d="M16.5 17.7h.01"/></svg> Arcade</b><div class="sp"></div><a class="xbtn" id="close" href="https://civilinitiatives.org/" title="Back to the Launchpad" aria-label="Close and go back to the Launchpad"><svg class="ico-i" viewBox="0 0 24 24" width="1.15em" height="1.15em" style="vertical-align:-.18em;flex:none" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></a></div>
 <main>
   <section id="menu">
     <h1>Arcade</h1>
     <p class="muted">Classic arcade games for a break between subjects. Best scores are saved on this device.</p>
-    <a class="gm-link" href="https://sandbox.civilinitiatives.org/" style="display:inline-flex;align-items:center;gap:8px;margin:2px 0 14px;padding:9px 16px;border-radius:999px;background:linear-gradient(110deg,#0f766e,#0891b2 50%,#4f46e5);color:#fff;font-weight:700;text-decoration:none">🎮 Make your own game in the Game Maker →</a>
+    <a class="gm-link" href="https://sandbox.civilinitiatives.org/" style="display:inline-flex;align-items:center;gap:8px;margin:2px 0 14px;padding:9px 16px;border-radius:999px;background:linear-gradient(110deg,#1F6651,#293791 50%,#5F6ECC);color:#FDFCF9;font-weight:700;text-decoration:none"><svg class="ico-i" viewBox="0 0 24 24" width="1.15em" height="1.15em" style="vertical-align:-.18em;flex:none" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 8h10a4 4 0 0 1 4 4.4l-.5 4a2.4 2.4 0 0 1-4.2 1.2L14.8 16H9.2l-1.5 1.6a2.4 2.4 0 0 1-4.2-1.2l-.5-4A4 4 0 0 1 7 8z"/><path d="M8 11v3M6.5 12.5h3M15.5 12h.01M17.5 13.5h.01"/></svg> Make your own game in the Game Maker →</a>
     <div class="grid" id="picks"></div>
   </section>
   <section class="stage" id="stage" aria-live="polite">
-    <div class="hud"><span id="title"></span><span>Score <span id="score">0</span></span><span>Best <span id="best">0</span></span><button type="button" id="again">Restart</button><button type="button" id="sndBtn" aria-label="Sound">🔊</button></div>
+    <div class="hud"><span id="title"></span><span>Score <span id="score">0</span></span><span>Best <span id="best">0</span></span><button type="button" id="again">Restart</button><button type="button" id="sndBtn" aria-label="Sound"><svg class="ico-i" viewBox="0 0 24 24" width="1.15em" height="1.15em" style="vertical-align:-.18em;flex:none" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 17.5V5.5l10-2v12"/><circle cx="6.5" cy="17.5" r="2.5"/><circle cx="16.5" cy="15.5" r="2.5"/></svg></button></div>
     <canvas id="cv" width="480" height="560" tabindex="0" aria-label="Game area"></canvas>
     <div class="pad" id="pad"></div>
     <p class="help" id="help"></p>
@@ -118,7 +119,7 @@ function overlay(lines){ var now = performance.now(); if (now - snd.overAt > 120
 
 /* ===================== Paper Plane =====================
    Tap / space to lift. Fly through the gaps in the clouds. */
-var plane = { id:"plane", name:"Paper Plane", icon:"✈️", bg:"#0ea5e9", sub:"Tap to fly through the gaps",
+var plane = { id:"plane", name:"Paper Plane", icon:"✈️", bg:"#3749C0", sub:"Tap to fly through the gaps",
   help:"Tap, click or press Space to lift the plane. Don't touch the clouds.",
   start:function(){ this.y = H/2; this.v = 0; this.walls = []; this.t = 0; this.dead = false; this.go = false; this.trail = [];
     this.puffs = []; for (var i = 0; i < 4; i++) this.puffs.push({ x: Math.random() * W, y: 40 + Math.random() * (H - 200), r: 22 + Math.random() * 16, sp: 0.25 + Math.random() * 0.3 });
@@ -138,10 +139,10 @@ var plane = { id:"plane", name:"Paper Plane", icon:"✈️", bg:"#0ea5e9", sub:"
       s.trail.push([90 - 24, s.y + 4]); if (s.trail.length > 8) s.trail.shift();
       s.puffs.forEach(function(c){ c.x -= c.sp; if (c.x < -60) { c.x = W + 60; c.y = 40 + Math.random() * (H - 200); } });
     } else if (s.dead) s.t++;
-    var sky = g.createLinearGradient(0, 0, 0, H); sky.addColorStop(0, "#38bdf8"); sky.addColorStop(1, "#bae6fd");
+    var sky = g.createLinearGradient(0, 0, 0, H); sky.addColorStop(0, "#5D6DD3"); sky.addColorStop(1, "#CBCFEC");
     g.fillStyle = sky; g.fillRect(0, 0, W, H);
     // sun and far-off puffs, drifting slower than the walls for depth
-    var sun = g.createRadialGradient(W - 70, 70, 6, W - 70, 70, 46); sun.addColorStop(0, "#fef9c3"); sun.addColorStop(1, "rgba(254,240,138,0)");
+    var sun = g.createRadialGradient(W - 70, 70, 6, W - 70, 70, 46); sun.addColorStop(0, "#F3E4CE"); sun.addColorStop(1, "rgba(254,240,138,0)");
     g.fillStyle = sun; g.beginPath(); g.arc(W - 70, 70, 46, 0, 6.28); g.fill();
     g.fillStyle = "rgba(255,255,255,.65)";
     s.puffs.forEach(function(c){ g.beginPath(); g.arc(c.x, c.y, c.r, 0, 6.28); g.arc(c.x + c.r * .8, c.y + 4, c.r * .7, 0, 6.28); g.arc(c.x - c.r * .8, c.y + 5, c.r * .6, 0, 6.28); g.fill(); });
@@ -149,7 +150,7 @@ var plane = { id:"plane", name:"Paper Plane", icon:"✈️", bg:"#0ea5e9", sub:"
     // the trail
     s.trail.forEach(function(t, i){ g.fillStyle = "rgba(255,255,255," + (i / s.trail.length * .5) + ")"; g.beginPath(); g.arc(t[0], t[1], 2.5, 0, 6.28); g.fill(); });
     g.save(); g.translate(90, s.y); g.rotate(Math.max(-0.5, Math.min(0.8, s.v / 10)));
-    g.fillStyle = "#f8fafc"; g.strokeStyle = "#0f172a"; g.lineWidth = 2;
+    g.fillStyle = "#FDFBF7"; g.strokeStyle = "#101329"; g.lineWidth = 2;
     g.beginPath(); g.moveTo(22, 0); g.lineTo(-18, -12); g.lineTo(-8, 0); g.lineTo(-18, 12); g.closePath(); g.fill(); g.stroke();
     g.restore();
     if (!s.go) overlay(["Paper Plane", "Tap or press Space to start"]);
@@ -157,7 +158,7 @@ var plane = { id:"plane", name:"Paper Plane", icon:"✈️", bg:"#0ea5e9", sub:"
     /* Puffy bumps along the edge that faces the gap, so the walls read
        as clouds. The bumps stick out past the hitbox, never into it, so
        brushing a bump is forgiven. */
-    function cloud(x, y, h, bumpsBelow){ if (h <= 0) return; g.fillStyle = "#f8fafc";
+    function cloud(x, y, h, bumpsBelow){ if (h <= 0) return; g.fillStyle = "#FDFBF7";
       g.beginPath(); g.roundRect ? g.roundRect(x, y, 60, h, 18) : g.rect(x, y, 60, h); g.fill();
       var ey = bumpsBelow ? y + h : y;
       for (var i = 0; i < 3; i++) { g.beginPath(); g.arc(x + 12 + i * 18, ey, 11, 0, 6.28); g.fill(); } }
@@ -167,8 +168,8 @@ var plane = { id:"plane", name:"Paper Plane", icon:"✈️", bg:"#0ea5e9", sub:"
 /* ===================== Block Drop =====================
    Falling shapes: fill a row to clear it. */
 var SHAPES = [[[1,1,1,1]],[[1,1],[1,1]],[[0,1,0],[1,1,1]],[[1,0,0],[1,1,1]],[[0,0,1],[1,1,1]],[[1,1,0],[0,1,1]],[[0,1,1],[1,1,0]]];
-var COLS = ["#22d3ee","#facc15","#a855f7","#3b82f6","#f97316","#ef4444","#22c55e"];
-var drop = { id:"drop", name:"Block Drop", icon:"🧩", bg:"#7c3aed", sub:"Fill rows to clear them",
+var COLS = ["#4758C9","#E79B28","#CC80C4","#5F6ED2","#E79B28","#E06653","#38AF8B"];
+var drop = { id:"drop", name:"Block Drop", icon:"🧩", bg:"#BE69B6", sub:"Fill rows to clear them",
   help:"Arrow keys: left/right to move, up to turn, down to drop faster. On a phone, use the buttons.",
   pad:[["◀","left"],["⟳","turn"],["▼","down"],["▶","right"]],
   start:function(){ this.c = 16; this.cols = 10; this.rows = 20; this.board = []; for (var r = 0; r < 20; r++) this.board.push(new Array(10).fill(0));
@@ -193,8 +194,8 @@ var drop = { id:"drop", name:"Block Drop", icon:"🧩", bg:"#7c3aed", sub:"Fill 
   step:function(){
     if (!this.dead && ++this.tick >= this.speed) { this.tick = 0; this.fall(); }
     var cell = 26, ox = 60, oy = 20;
-    g.fillStyle = "#0b1022"; g.fillRect(0, 0, W, H);
-    g.fillStyle = "#151c38"; g.fillRect(ox, oy, cell * this.cols, cell * this.rows);
+    g.fillStyle = "#0D0F20"; g.fillRect(0, 0, W, H);
+    g.fillStyle = "#161A37"; g.fillRect(ox, oy, cell * this.cols, cell * this.rows);
     // faint grid, so a half-finished row is easy to count
     g.strokeStyle = "rgba(255,255,255,.05)"; g.lineWidth = 1;
     for (var gx = 1; gx < this.cols; gx++) { g.beginPath(); g.moveTo(ox + gx * cell, oy); g.lineTo(ox + gx * cell, oy + this.rows * cell); g.stroke(); }
@@ -210,8 +211,8 @@ var drop = { id:"drop", name:"Block Drop", icon:"🧩", bg:"#7c3aed", sub:"Fill 
     }
     if (this.flash > 0) { g.fillStyle = "rgba(255,255,255," + (this.flash / 20) + ")"; g.fillRect(ox, oy, cell * this.cols, cell * this.rows); this.flash--; }
     // the Next box
-    g.fillStyle = "#94a3b8"; g.font = "700 14px system-ui"; g.textAlign = "left"; g.fillText("NEXT", ox + cell * this.cols + 26, oy + 16);
-    g.fillStyle = "#151c38"; g.fillRect(ox + cell * this.cols + 22, oy + 26, 5 * 18 + 8, 3 * 18 + 8);
+    g.fillStyle = "#878FC5"; g.font = "700 14px system-ui"; g.textAlign = "left"; g.fillText("NEXT", ox + cell * this.cols + 26, oy + 16);
+    g.fillStyle = "#161A37"; g.fillRect(ox + cell * this.cols + 22, oy + 26, 5 * 18 + 8, 3 * 18 + 8);
     var ns = SHAPES[this.nq];
     ns.forEach(function(row, r){ row.forEach(function(v, c){ if (v) { g.fillStyle = COLS[self.nq]; g.fillRect(ox + cell * self.cols + 30 + c * 18, oy + 36 + r * 18, 16, 16); } }); });
     if (this.dead) overlay(["Game over - " + score, "Press Up (or ⟳) to play again"]);
@@ -221,7 +222,7 @@ var drop = { id:"drop", name:"Block Drop", icon:"🧩", bg:"#7c3aed", sub:"Fill 
 
 /* ===================== Doubles =====================
    Slide the tiles; two the same join into one twice as big. */
-var dbl = { id:"doubles", name:"Doubles", icon:"🔢", bg:"#f59e0b", sub:"Slide and join matching tiles",
+var dbl = { id:"doubles", name:"Doubles", icon:"🔢", bg:"#E6941A", sub:"Slide and join matching tiles",
   help:"Arrow keys or swipe to slide every tile. Two the same join up. How big can you get?",
   pad:[["◀","left"],["▲","up"],["▼","down"],["▶","right"]],
   start:function(){ this.b = [[0,0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0]]; this.dead = false; this.add(); this.add(); setScore(0); },
@@ -243,17 +244,17 @@ var dbl = { id:"doubles", name:"Doubles", icon:"🔢", bg:"#f59e0b", sub:"Slide 
     if (!can) this.dead = true; },
   step:function(){
     var size = 100, gap = 10, ox = (W - (size * 4 + gap * 5)) / 2, oy = 70;
-    g.fillStyle = "#1e1b4b"; g.fillRect(0, 0, W, H);
-    g.fillStyle = "#312e81"; g.fillRect(ox, oy, size * 4 + gap * 5, size * 4 + gap * 5);
-    var pal = { 2:"#fef3c7", 4:"#fde68a", 8:"#fdba74", 16:"#fb923c", 32:"#f87171", 64:"#ef4444", 128:"#facc15", 256:"#eab308", 512:"#a3e635", 1024:"#22c55e", 2048:"#06b6d4" };
+    g.fillStyle = "#1D2349"; g.fillRect(0, 0, W, H);
+    g.fillStyle = "#323C7D"; g.fillRect(ox, oy, size * 4 + gap * 5, size * 4 + gap * 5);
+    var pal = { 2:"#F4E6D1", 4:"#F3CD94", 8:"#F1C480", 16:"#EBAB4C", 32:"#EA8E7F", 64:"#E06653", 128:"#E79B28", 256:"#DA8C18", 512:"#51CAA6", 1024:"#38AF8B", 2048:"#2E3FAC" };
     for (var y = 0; y < 4; y++) for (var x = 0; x < 4; x++) { var v = this.b[y][x], X = ox + gap + x * (size + gap), Y = oy + gap + y * (size + gap);
       var sc = 1;
       if (this.pop && this.pop.x === x && this.pop.y === y && this.pop.age > 0) { sc = 1 - this.pop.age / 10; this.pop.age--; }
       var off = size * (1 - sc) / 2;
-      g.fillStyle = "#3730a3"; g.fillRect(X, Y, size, size);
-      if (v) { g.fillStyle = pal[v] || "#a855f7"; g.fillRect(X + off, Y + off, size * sc, size * sc); }
-      if (v && sc > 0.6) { g.fillStyle = v <= 4 ? "#78350f" : "#111827"; g.font = "800 " + Math.round((v < 100 ? 40 : v < 1000 ? 32 : 26) * sc) + "px system-ui,sans-serif"; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText(v, X + size/2, Y + size/2 + 2); g.textBaseline = "alphabetic"; } }
-    text("Doubles", 46, 26, "#fde68a");
+      g.fillStyle = "#3A4699"; g.fillRect(X, Y, size, size);
+      if (v) { g.fillStyle = pal[v] || "#CC80C4"; g.fillRect(X + off, Y + off, size * sc, size * sc); }
+      if (v && sc > 0.6) { g.fillStyle = v <= 4 ? "#7A4E0D" : "#111427"; g.font = "800 " + Math.round((v < 100 ? 40 : v < 1000 ? 32 : 26) * sc) + "px system-ui,sans-serif"; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText(v, X + size/2, Y + size/2 + 2); g.textBaseline = "alphabetic"; } }
+    text("Doubles", 46, 26, "#F3CD94");
     if (this.dead) overlay(["No moves left - " + score, "Tap, or press any arrow, to play again"]);
   },
   key:function(k){ var m = { ArrowLeft:"left", ArrowRight:"right", ArrowUp:"up", ArrowDown:"down" }; if (m[k]) { this.act(m[k]); return true; } },
@@ -264,7 +265,7 @@ var dbl = { id:"doubles", name:"Doubles", icon:"🔢", bg:"#f59e0b", sub:"Slide 
    Steer the rocket, dodge and blast the asteroids. Big ones break into
    two smaller ones. Each asteroid has its own lumpy shape and craters,
    made once when it appears so it doesn't wobble as it turns. */
-var rocks = { id:"rocks", name:"Space Rocks", icon:"🚀", bg:"#1e293b", sub:"Blast the asteroids, don't get hit",
+var rocks = { id:"rocks", name:"Space Rocks", icon:"🚀", bg:"#1B203E", sub:"Blast the asteroids, don't get hit",
   help:"Left/right to move, Space to fire. On a phone: drag to steer - it fires by itself.",
   start:function(){ this.x = W/2; this.tilt = 0; this.shots = []; this.rocks = []; this.bits = []; this.t = 0; this.cool = 0; this.dead = false; this.lives = 3; this.hurt = 0;
     this.stars = []; for (var i = 0; i < 90; i++) this.stars.push([Math.random() * W, Math.random() * H, Math.random() * 1.6 + .3]);
@@ -273,11 +274,11 @@ var rocks = { id:"rocks", name:"Space Rocks", icon:"🚀", bg:"#1e293b", sub:"Bl
     var n = 9 + Math.floor(Math.random() * 4), pts = [], craters = [];
     for (var i = 0; i < n; i++) pts.push(0.72 + Math.random() * 0.32);
     for (var c = 0; c < 2 + Math.floor(r / 12); c++) { var an = Math.random() * 6.28, d = Math.random() * r * .55; craters.push([Math.cos(an) * d, Math.sin(an) * d, r * (.12 + Math.random() * .12)]); }
-    var tone = ["#8b7d6b","#7c6f64","#94877a","#6b6158"][Math.floor(Math.random() * 4)];
+    var tone = ["#6E5B9B","#64538D","#A08E6E","#57487B"][Math.floor(Math.random() * 4)];
     return { x: x, y: y, r: r, v: v, vx: (Math.random() - .5) * .8, a: Math.random() * 6, spin: (Math.random() - .5) * .04, pts: pts, craters: craters, tone: tone };
   },
   boom:function(x, y, n, col){ for (var i = 0; i < n; i++) { var an = Math.random() * 6.28, sp = 1 + Math.random() * 3.5;
-    this.bits.push({ x: x, y: y, vx: Math.cos(an) * sp, vy: Math.sin(an) * sp, life: 30 + Math.random() * 20, col: col || (Math.random() < .5 ? "#fbbf24" : "#f97316") }); } },
+    this.bits.push({ x: x, y: y, vx: Math.cos(an) * sp, vy: Math.sin(an) * sp, life: 30 + Math.random() * 20, col: col || (Math.random() < .5 ? "#E9A136" : "#E79B28") }); } },
   step:function(){
     var s = this, SY = H - 70;
     if (!s.dead) {
@@ -292,7 +293,7 @@ var rocks = { id:"rocks", name:"Space Rocks", icon:"🚀", bg:"#1e293b", sub:"Bl
         s.shots.forEach(function(b){ if (!b.hit && !r.hit && Math.hypot(b.x - r.x, b.y - r.y) < r.r) { b.hit = r.hit = true; setScore(score + 1);
           s.boom(r.x, r.y, Math.round(r.r / 2), null);
           if (r.r > 26) for (var k = -1; k <= 1; k += 2) { var c = s.rock(r.x + k * 8, r.y, r.r * .55, r.v + .4); c.vx = k * 1.2; born.push(c); } } });
-        if (!r.hit && !s.hurt && Math.hypot(s.x - r.x, SY - r.y) < r.r + 16) { r.hit = true; s.lives--; s.hurt = 70; s.boom(s.x, SY, 26, "#38bdf8");
+        if (!r.hit && !s.hurt && Math.hypot(s.x - r.x, SY - r.y) < r.r + 16) { r.hit = true; s.lives--; s.hurt = 70; s.boom(s.x, SY, 26, "#5D6DD3");
           if (s.lives <= 0) { s.dead = true; s.boom(s.x, SY, 60, null); } } });
       s.rocks = s.rocks.filter(function(r){ return !r.hit && r.y < H + 50 && r.x > -60 && r.x < W + 60; }).concat(born);
       s.shots = s.shots.filter(function(b){ return !b.hit; });
@@ -300,20 +301,20 @@ var rocks = { id:"rocks", name:"Space Rocks", icon:"🚀", bg:"#1e293b", sub:"Bl
     s.bits.forEach(function(p){ p.x += p.vx; p.y += p.vy; p.vx *= .97; p.vy *= .97; p.life--; }); s.bits = s.bits.filter(function(p){ return p.life > 0; });
 
     // space, with a far-off planet and stars moving at different speeds
-    var bg = g.createLinearGradient(0, 0, 0, H); bg.addColorStop(0, "#020617"); bg.addColorStop(1, "#1e1b4b"); g.fillStyle = bg; g.fillRect(0, 0, W, H);
-    var pl = g.createRadialGradient(W - 90, 110, 10, W - 80, 120, 70); pl.addColorStop(0, "#a78bfa"); pl.addColorStop(1, "#4c1d95");
+    var bg = g.createLinearGradient(0, 0, 0, H); bg.addColorStop(0, "#110E18"); bg.addColorStop(1, "#1D2349"); g.fillStyle = bg; g.fillRect(0, 0, W, H);
+    var pl = g.createRadialGradient(W - 90, 110, 10, W - 80, 120, 70); pl.addColorStop(0, "#A0A9E5"); pl.addColorStop(1, "#783A72");
     g.fillStyle = pl; g.globalAlpha = .55; g.beginPath(); g.arc(W - 80, 120, 60, 0, 6.28); g.fill(); g.globalAlpha = 1;
     s.stars.forEach(function(st){ if (!reduce && !s.dead) { st[1] += st[2] * .9; if (st[1] > H) { st[1] = 0; st[0] = Math.random() * W; } }
-      g.fillStyle = st[2] > 1.4 ? "#fff" : "#94a3b8"; g.fillRect(st[0], st[1], st[2], st[2]); });
+      g.fillStyle = st[2] > 1.4 ? "#fff" : "#878FC5"; g.fillRect(st[0], st[1], st[2], st[2]); });
 
     // laser bolts: a glowing streak, not a block
-    s.shots.forEach(function(b){ var lg = g.createLinearGradient(b.x, b.y - 16, b.x, b.y + 6); lg.addColorStop(0, "rgba(134,239,172,0)"); lg.addColorStop(1, "#86efac");
+    s.shots.forEach(function(b){ var lg = g.createLinearGradient(b.x, b.y - 16, b.x, b.y + 6); lg.addColorStop(0, "rgba(134,239,172,0)"); lg.addColorStop(1, "#96DFC9");
       g.strokeStyle = lg; g.lineWidth = 4; g.lineCap = "round"; g.beginPath(); g.moveTo(b.x, b.y + 6); g.lineTo(b.x, b.y - 16); g.stroke();
-      g.fillStyle = "#f0fdf4"; g.beginPath(); g.arc(b.x, b.y + 5, 2.2, 0, 6.28); g.fill(); });
+      g.fillStyle = "#FBF8F2"; g.beginPath(); g.arc(b.x, b.y + 5, 2.2, 0, 6.28); g.fill(); });
 
     // asteroids: lumpy outline, light from the top left, craters
     s.rocks.forEach(function(r){ g.save(); g.translate(r.x, r.y); g.rotate(r.a);
-      var sh = g.createRadialGradient(-r.r * .4, -r.r * .4, r.r * .1, 0, 0, r.r * 1.1); sh.addColorStop(0, "#d6cfc4"); sh.addColorStop(.35, r.tone); sh.addColorStop(1, "#2a2420");
+      var sh = g.createRadialGradient(-r.r * .4, -r.r * .4, r.r * .1, 0, 0, r.r * 1.1); sh.addColorStop(0, "#EDD3AD"); sh.addColorStop(.35, r.tone); sh.addColorStop(1, "#211B2F");
       g.fillStyle = sh; g.beginPath();
       r.pts.forEach(function(k, i){ var an = i / r.pts.length * 6.28; g[i ? "lineTo" : "moveTo"](Math.cos(an) * r.r * k, Math.sin(an) * r.r * k); });
       g.closePath(); g.fill(); g.strokeStyle = "rgba(0,0,0,.35)"; g.lineWidth = 1.5; g.stroke();
@@ -328,14 +329,14 @@ var rocks = { id:"rocks", name:"Space Rocks", icon:"🚀", bg:"#1e293b", sub:"Bl
     if (!s.dead && !(s.hurt && Math.floor(s.hurt / 5) % 2)) {
       g.save(); g.translate(s.x, SY); g.rotate(s.tilt);
       var fl = 14 + (reduce ? 0 : Math.random() * 10);
-      var fg = g.createLinearGradient(0, 16, 0, 16 + fl); fg.addColorStop(0, "#fde047"); fg.addColorStop(.5, "#f97316"); fg.addColorStop(1, "rgba(239,68,68,0)");
+      var fg = g.createLinearGradient(0, 16, 0, 16 + fl); fg.addColorStop(0, "#ECB158"); fg.addColorStop(.5, "#E79B28"); fg.addColorStop(1, "rgba(239,68,68,0)");
       g.fillStyle = fg; g.beginPath(); g.moveTo(-7, 16); g.quadraticCurveTo(0, 16 + fl * 1.4, 7, 16); g.closePath(); g.fill();
-      g.fillStyle = "#dc2626"; g.beginPath(); g.moveTo(-10, 6); g.lineTo(-20, 20); g.lineTo(-10, 16); g.closePath(); g.fill();
+      g.fillStyle = "#D4442E"; g.beginPath(); g.moveTo(-10, 6); g.lineTo(-20, 20); g.lineTo(-10, 16); g.closePath(); g.fill();
       g.beginPath(); g.moveTo(10, 6); g.lineTo(20, 20); g.lineTo(10, 16); g.closePath(); g.fill();
-      var bd = g.createLinearGradient(-11, 0, 11, 0); bd.addColorStop(0, "#94a3b8"); bd.addColorStop(.45, "#f8fafc"); bd.addColorStop(1, "#64748b");
+      var bd = g.createLinearGradient(-11, 0, 11, 0); bd.addColorStop(0, "#878FC5"); bd.addColorStop(.45, "#FDFBF7"); bd.addColorStop(1, "#4F5AA0");
       g.fillStyle = bd; g.beginPath(); g.moveTo(0, -26); g.bezierCurveTo(12, -14, 11, 4, 10, 17); g.lineTo(-10, 17); g.bezierCurveTo(-11, 4, -12, -14, 0, -26); g.fill();
-      g.fillStyle = "#dc2626"; g.beginPath(); g.moveTo(0, -26); g.bezierCurveTo(6, -21, 8, -17, 8.5, -14); g.lineTo(-8.5, -14); g.bezierCurveTo(-8, -17, -6, -21, 0, -26); g.fill();
-      g.fillStyle = "#0ea5e9"; g.beginPath(); g.arc(0, -3, 5, 0, 6.28); g.fill(); g.strokeStyle = "#334155"; g.lineWidth = 2; g.stroke();
+      g.fillStyle = "#D4442E"; g.beginPath(); g.moveTo(0, -26); g.bezierCurveTo(6, -21, 8, -17, 8.5, -14); g.lineTo(-8.5, -14); g.bezierCurveTo(-8, -17, -6, -21, 0, -26); g.fill();
+      g.fillStyle = "#3749C0"; g.beginPath(); g.arc(0, -3, 5, 0, 6.28); g.fill(); g.strokeStyle = "#2B325D"; g.lineWidth = 2; g.stroke();
       g.fillStyle = "rgba(255,255,255,.7)"; g.beginPath(); g.arc(-1.6, -4.6, 1.6, 0, 6.28); g.fill();
       g.restore();
     }
@@ -353,23 +354,23 @@ var rocks = { id:"rocks", name:"Space Rocks", icon:"🚀", bg:"#1e293b", sub:"Bl
    Tap to flap a robin through gaps in the hedges. Our own bird and
    garden, not anyone else's game. */
 var BIRDS = [
-  { name:"Robin",     body:"#92400e", breast:"#f97316", wing:"#78350f" },
-  { name:"Blue tit",  body:"#2563eb", breast:"#facc15", wing:"#1e40af" },
-  { name:"Goldfinch", body:"#a16207", breast:"#dc2626", wing:"#111827" }
+  { name:"Robin",     body:"#905D10", breast:"#E79B28", wing:"#7A4E0D" },
+  { name:"Blue tit",  body:"#4859C8", breast:"#E79B28", wing:"#33419A" },
+  { name:"Goldfinch", body:"#976111", breast:"#D4442E", wing:"#111427" }
 ];
 /* The sky as the score climbs: day, then sunset at 10, night at 25,
    snow at 50 - the same scores that earn the medals. */
 var PHASES = [
-  { at:0,  sky:["#fde68a","#fbcfe8"], hill:"#86efac", grass:"#65a30d" },
-  { at:10, sky:["#fb923c","#fde68a"], hill:"#4ade80", grass:"#4d7c0f" },
-  { at:25, sky:["#1e293b","#64748b"], hill:"#14532d", grass:"#365314" },
-  { at:50, sky:["#cbd5e1","#f8fafc"], hill:"#f1f5f9", grass:"#e2e8f0" }
+  { at:0,  sky:["#F3CD94","#EEDCEC"], hill:"#96DFC9", grass:"#27896C" },
+  { at:10, sky:["#EBAB4C","#F3CD94"], hill:"#5ECAAA", grass:"#206B54" },
+  { at:25, sky:["#1B203E","#4F5AA0"], hill:"#1B4C3D", grass:"#1B4C3D" },
+  { at:50, sky:["#C7CBE5","#FDFBF7"], hill:"#FAF6EF", grass:"#DFE1F3" }
 ];
-var robin = { id:"robin", name:"Robin Hop", icon:"🐦", bg:"#16a34a", sub:"Flap through the hedges",
+var robin = { id:"robin", name:"Robin Hop", icon:"🐦", bg:"#2C8D70", sub:"Flap through the hedges",
   help:"Tap, click or press Space to flap. Fly through the gaps in the hedges. Medals at 10, 25 and 50 - the sky changes too. Press B (or tap a bird on the start screen) to change bird.",
   start:function(){ this.y = H/2; this.v = 0; this.hedges = []; this.t = 0; this.dead = false; this.go = false; this.wing = 0;
     this.puffs = []; for (var i = 0; i < 3; i++) this.puffs.push({ x: Math.random() * W, y: 40 + Math.random() * 160, r: 24 + Math.random() * 14 });
-    this.flowers = []; for (var f = 0; f < 10; f++) this.flowers.push({ x: 20 + f * 48 + Math.random() * 20, c: ["#f43f5e","#eab308","#a855f7","#f97316"][f % 4] });
+    this.flowers = []; for (var f = 0; f < 10; f++) this.flowers.push({ x: 20 + f * 48 + Math.random() * 20, c: ["#E16552","#DA8C18","#CC80C4","#E79B28"][f % 4] });
     this.nightStars = []; for (var ns = 0; ns < 40; ns++) this.nightStars.push([Math.random() * W, Math.random() * (H - 120)]);
     this.flakes = []; for (var fl = 0; fl < 45; fl++) this.flakes.push([Math.random() * W, Math.random() * H, 1 + Math.random() * 2]);
     this.bird = read("hl.arc.robinBird", 0) % BIRDS.length;
@@ -401,7 +402,7 @@ var robin = { id:"robin", name:"Robin Hop", icon:"🐦", bg:"#16a34a", sub:"Flap
     var sky = g.createLinearGradient(0, 0, 0, H); sky.addColorStop(0, ph.sky[0]); sky.addColorStop(1, ph.sky[1]);
     g.fillStyle = sky; g.fillRect(0, 0, W, H);
     if (ph.at === 25) { g.fillStyle = "#fff"; s.nightStars.forEach(function(st){ g.fillRect(st[0], st[1], 2, 2); });
-      g.fillStyle = "#fef9c3"; g.beginPath(); g.arc(W - 80, 70, 22, 0, 6.28); g.fill();
+      g.fillStyle = "#F3E4CE"; g.beginPath(); g.arc(W - 80, 70, 22, 0, 6.28); g.fill();
       g.fillStyle = ph.sky[0]; g.beginPath(); g.arc(W - 72, 64, 19, 0, 6.28); g.fill(); }
     g.fillStyle = "rgba(255,255,255,.7)";
     s.puffs.forEach(function(c){ if (s.go && !s.dead) { c.x -= 0.3; if (c.x < -50) c.x = W + 50; }
@@ -410,9 +411,9 @@ var robin = { id:"robin", name:"Robin Hop", icon:"🐦", bg:"#16a34a", sub:"Flap
     s.hedges.forEach(function(h){ hedge(h.x, 0, h.top); hedge(h.x, h.top + h.gap, H - 40 - h.top - h.gap); });
     g.fillStyle = ph.grass; g.fillRect(0, H - 40, W, 40);
     if (ph.at < 50) s.flowers.forEach(function(f){ if (s.go && !s.dead) { f.x -= 1.4; if (f.x < -10) f.x = W + 10; }
-      g.strokeStyle = "#3f6212"; g.lineWidth = 2; g.beginPath(); g.moveTo(f.x, H - 18); g.lineTo(f.x, H - 30); g.stroke();
+      g.strokeStyle = "#1D5746"; g.lineWidth = 2; g.beginPath(); g.moveTo(f.x, H - 18); g.lineTo(f.x, H - 30); g.stroke();
       g.fillStyle = f.c; for (var pt = 0; pt < 5; pt++) { var an = pt / 5 * 6.28; g.beginPath(); g.arc(f.x + Math.cos(an) * 4.5, H - 32 + Math.sin(an) * 4.5, 3, 0, 6.28); g.fill(); }
-      g.fillStyle = "#fde047"; g.beginPath(); g.arc(f.x, H - 32, 2.5, 0, 6.28); g.fill(); });
+      g.fillStyle = "#ECB158"; g.beginPath(); g.arc(f.x, H - 32, 2.5, 0, 6.28); g.fill(); });
     // snow falls over everything in the last phase
     if (ph.at === 50) { g.fillStyle = "rgba(255,255,255,.9)"; s.flakes.forEach(function(fk){
       if (!reduce && s.go && !s.dead) { fk[1] += fk[2]; fk[0] += Math.sin(fk[1] / 30); if (fk[1] > H) { fk[1] = -4; fk[0] = Math.random() * W; } }
@@ -423,7 +424,7 @@ var robin = { id:"robin", name:"Robin Hop", icon:"🐦", bg:"#16a34a", sub:"Flap
       if (scale == null) g.rotate(Math.max(-0.4, Math.min(1.1, s.v / 9)));
       g.fillStyle = bd.body; g.beginPath(); g.arc(0, 0, 15, 0, Math.PI * 2); g.fill();
       g.fillStyle = bd.breast; g.beginPath(); g.arc(5, 4, 9, 0, Math.PI * 2); g.fill();
-      g.fillStyle = "#facc15"; g.beginPath(); g.moveTo(13, -3); g.lineTo(22, 0); g.lineTo(13, 3); g.fill();
+      g.fillStyle = "#E79B28"; g.beginPath(); g.moveTo(13, -3); g.lineTo(22, 0); g.lineTo(13, 3); g.fill();
       g.fillStyle = "#111"; g.beginPath(); g.arc(7, -6, 2.2, 0, Math.PI * 2); g.fill();
       g.fillStyle = bd.wing; g.beginPath(); g.ellipse(-4, s.wing > 0 ? -10 : 2, 9, 5, s.wing > 0 ? -0.6 : 0.3, 0, Math.PI * 2); g.fill();
       g.restore(); }
@@ -431,16 +432,16 @@ var robin = { id:"robin", name:"Robin Hop", icon:"🐦", bg:"#16a34a", sub:"Flap
     var medal = score >= 50 ? "\ud83e\udd47 GOLD!" : score >= 25 ? "\ud83e\udd48 Silver!" : score >= 10 ? "\ud83e\udd49 Bronze!" : "";
     if (!s.go) { overlay(["Robin Hop", "Tap or press Space to flap"]);
       // pick your bird
-      text("Pick your bird", H/2 + 34, 15, "#e2e8f0");
+      text("Pick your bird", H/2 + 34, 15, "#DFE1F3");
       for (var bi = 0; bi < BIRDS.length; bi++) { var bx = W/2 + (bi - 1) * 70, by = H/2 + 64;
-        if (bi === s.bird) { g.strokeStyle = "#fde68a"; g.lineWidth = 3; g.beginPath(); g.arc(bx, by, 24, 0, 6.28); g.stroke(); }
+        if (bi === s.bird) { g.strokeStyle = "#F3CD94"; g.lineWidth = 3; g.beginPath(); g.arc(bx, by, 24, 0, 6.28); g.stroke(); }
         var bk = bd; bd = BIRDS[bi]; drawBird(bx, by, 1); bd = bk;
-        g.fillStyle = bi === s.bird ? "#fde68a" : "#cbd5e1"; g.font = "700 12px system-ui,sans-serif"; g.textAlign = "center";
+        g.fillStyle = bi === s.bird ? "#F3CD94" : "#C7CBE5"; g.font = "700 12px system-ui,sans-serif"; g.textAlign = "center";
         g.fillText(BIRDS[bi].name, bx, by + 40); } }
     if (s.dead) overlay(["Bump! Score " + score + (medal ? "  " + medal : ""),
       medal ? "Tap or press Space to fly again" : "First medal at 10 - tap to fly again"]);
-    function hedge(x, y, h){ if (h <= 0) return; g.fillStyle = "#15803d"; g.fillRect(x, y, 70, h);
-      g.fillStyle = "#22c55e"; for (var yy = y + 8; yy < y + h - 4; yy += 18) for (var xx = x + 8; xx < x + 66; xx += 20) { g.beginPath(); g.arc(xx, yy, 6, 0, Math.PI * 2); g.fill(); } }
+    function hedge(x, y, h){ if (h <= 0) return; g.fillStyle = "#24715A"; g.fillRect(x, y, 70, h);
+      g.fillStyle = "#38AF8B"; for (var yy = y + 8; yy < y + h - 4; yy += 18) for (var xx = x + 8; xx < x + 66; xx += 20) { g.beginPath(); g.arc(xx, yy, 6, 0, Math.PI * 2); g.fill(); } }
   }
 };
 
@@ -460,7 +461,7 @@ var LEVELS = [
     { x:350, w:16, h:60, y:-122 }, { x:400, w:16, h:60, y:-122 }, { x:344, w:78, h:12, y:-182 },
     { gob:true, x:268, y:-82 }, { gob:true, x:368, y:0 }, { gob:true, x:368, y:-194 } ]
 ];
-var cata = { id:"catapult", name:"Catapult Castle", icon:"🏰", bg:"#b45309", sub:"Smash the towers, knock out goblins",
+var cata = { id:"catapult", name:"Catapult Castle", icon:"🏰", bg:"#AA6E13", sub:"Smash the towers, knock out goblins",
   help:"Drag back from the catapult, aim, and let go. Knock every goblin out. 5 stones a level.",
   GROUND: H - 50, SX: 90, SY: H - 130,
   start:function(){ this.lvl = 0; setScore(0); this.load(); },
@@ -501,27 +502,27 @@ var cata = { id:"catapult", name:"Catapult Castle", icon:"🏰", bg:"#b45309", s
       else if (s.left === 0 && !s.stones.length) { s.wait++; if (s.wait > 90) s.msg = "lost"; }
     }
     // draw
-    var sky = g.createLinearGradient(0, 0, 0, H); sky.addColorStop(0, "#93c5fd"); sky.addColorStop(1, "#e0f2fe");
+    var sky = g.createLinearGradient(0, 0, 0, H); sky.addColorStop(0, "#A8B1E8"); sky.addColorStop(1, "#E7E9F7");
     g.fillStyle = sky; g.fillRect(0, 0, W, H);
-    g.fillStyle = "#4d7c0f"; g.fillRect(0, G, W, H - G);
+    g.fillStyle = "#206B54"; g.fillRect(0, G, W, H - G);
     // catapult
-    g.strokeStyle = "#78350f"; g.lineWidth = 8; g.beginPath(); g.moveTo(s.SX, G); g.lineTo(s.SX, s.SY + 20); g.stroke();
+    g.strokeStyle = "#7A4E0D"; g.lineWidth = 8; g.beginPath(); g.moveTo(s.SX, G); g.lineTo(s.SX, s.SY + 20); g.stroke();
     g.lineWidth = 6; g.beginPath(); g.moveTo(s.SX - 16, s.SY - 10); g.lineTo(s.SX, s.SY + 20); g.lineTo(s.SX + 16, s.SY - 10); g.stroke();
     var hold = s.aim || { x: s.SX, y: s.SY };
-    g.strokeStyle = "#451a03"; g.lineWidth = 3; g.beginPath(); g.moveTo(s.SX - 16, s.SY - 10); g.lineTo(hold.x, hold.y); g.lineTo(s.SX + 16, s.SY - 10); g.stroke();
-    if (s.left > 0 && !s.msg) { g.fillStyle = "#57534e"; g.beginPath(); g.arc(hold.x, hold.y, 11, 0, Math.PI * 2); g.fill();
+    g.strokeStyle = "#412A07"; g.lineWidth = 3; g.beginPath(); g.moveTo(s.SX - 16, s.SY - 10); g.lineTo(hold.x, hold.y); g.lineTo(s.SX + 16, s.SY - 10); g.stroke();
+    if (s.left > 0 && !s.msg) { g.fillStyle = "#4A3D68"; g.beginPath(); g.arc(hold.x, hold.y, 11, 0, Math.PI * 2); g.fill();
       if (!s.aim && !s.stones.length) { g.strokeStyle = "rgba(69,26,3,.3)"; g.lineWidth = 2; g.setLineDash([5, 5]); g.beginPath(); g.arc(s.SX, s.SY, 50, 0, 6.28); g.stroke(); g.setLineDash([]); } }
     // aiming dots
     if (s.aim) { var vx = (s.SX - s.aim.x) * 0.2, vy = (s.SY - s.aim.y) * 0.2, x = s.SX, y = s.SY; g.fillStyle = "rgba(0,0,0,.35)";
       for (var i = 0; i < 26; i++) { vy += grav; x += vx; y += vy; if (i % 2) { g.beginPath(); g.arc(x, y, 2.5, 0, Math.PI * 2); g.fill(); } } }
-    s.blocks.forEach(function(b){ g.fillStyle = "#b45309"; g.fillRect(b.x, b.y, b.w, b.h); g.strokeStyle = "#78350f"; g.lineWidth = 2; g.strokeRect(b.x + 1, b.y + 1, b.w - 2, b.h - 2); });
-    s.gobs.forEach(function(gb){ if (gb.out) return; g.fillStyle = "#84cc16"; g.beginPath(); g.arc(gb.x, gb.y, gb.r, 0, Math.PI * 2); g.fill();
-      g.fillStyle = "#365314"; g.beginPath(); g.moveTo(gb.x - 12, gb.y - 4); g.lineTo(gb.x - 20, gb.y - 12); g.lineTo(gb.x - 9, gb.y - 9); g.fill();
+    s.blocks.forEach(function(b){ g.fillStyle = "#AA6E13"; g.fillRect(b.x, b.y, b.w, b.h); g.strokeStyle = "#7A4E0D"; g.lineWidth = 2; g.strokeRect(b.x + 1, b.y + 1, b.w - 2, b.h - 2); });
+    s.gobs.forEach(function(gb){ if (gb.out) return; g.fillStyle = "#34AE89"; g.beginPath(); g.arc(gb.x, gb.y, gb.r, 0, Math.PI * 2); g.fill();
+      g.fillStyle = "#1B4C3D"; g.beginPath(); g.moveTo(gb.x - 12, gb.y - 4); g.lineTo(gb.x - 20, gb.y - 12); g.lineTo(gb.x - 9, gb.y - 9); g.fill();
       g.beginPath(); g.moveTo(gb.x + 12, gb.y - 4); g.lineTo(gb.x + 20, gb.y - 12); g.lineTo(gb.x + 9, gb.y - 9); g.fill();
       g.fillStyle = "#fff"; g.beginPath(); g.arc(gb.x - 4, gb.y - 2, 3, 0, Math.PI * 2); g.arc(gb.x + 4, gb.y - 2, 3, 0, Math.PI * 2); g.fill();
       g.fillStyle = "#111"; g.beginPath(); g.arc(gb.x - 4, gb.y - 2, 1.4, 0, Math.PI * 2); g.arc(gb.x + 4, gb.y - 2, 1.4, 0, Math.PI * 2); g.fill(); });
-    s.stones.forEach(function(st){ g.fillStyle = "#57534e"; g.beginPath(); g.arc(st.x, st.y, st.r, 0, Math.PI * 2); g.fill(); });
-    g.fillStyle = "#0f172a"; g.font = "700 16px system-ui"; g.textAlign = "left";
+    s.stones.forEach(function(st){ g.fillStyle = "#4A3D68"; g.beginPath(); g.arc(st.x, st.y, st.r, 0, Math.PI * 2); g.fill(); });
+    g.fillStyle = "#101329"; g.font = "700 16px system-ui"; g.textAlign = "left";
     g.fillText("Level " + (s.lvl + 1) + " of " + LEVELS.length + "   Stones: " + "●".repeat(s.left), 12, 26);
     if (!s.stones.length && !s.aim && s.left === 5 && !s.msg) { g.textAlign = "center"; g.fillText("Drag back from the catapult and let go", W / 2, 60); }
     if (s.msg === "won") overlay([s.lvl + 1 < LEVELS.length ? "Level " + (s.lvl + 1) + " cleared!" : "Castle conquered! " + score, "Tap or press Space for the next one"]);
@@ -542,7 +543,7 @@ var cata = { id:"catapult", name:"Catapult Castle", icon:"🏰", bg:"#b45309", s
 /* ===================== Paper Toss =====================
    Flick a scrunched-up ball of paper into the bin. A fan blows it off
    course - read the wind before you throw. */
-var toss = { id:"toss", name:"Paper Toss", icon:"🗑️", bg:"#64748b", sub:"Flick the paper in the bin",
+var toss = { id:"toss", name:"Paper Toss", icon:"🗑️", bg:"#4F5AA0", sub:"Flick the paper in the bin",
   help:"Drag from the paper ball towards the bin and let go. Watch the fan - it blows the ball sideways.",
   start:function(){ this.streak = 0; setScore(0); this.newWind(); this.reset(); },
   newWind:function(){ this.wind = Math.round((Math.random() * 2 - 1) * Math.min(6, 1 + score) * 10) / 10; },
@@ -567,32 +568,32 @@ var toss = { id:"toss", name:"Paper Toss", icon:"🗑️", bg:"#64748b", sub:"Fl
         s.msgT = 60; } }
     else if (s.msgT && --s.msgT === 0) s.reset();
     // office floor
-    g.fillStyle = "#e7e5e4"; g.fillRect(0, 0, W, H); g.fillStyle = "#d6d3d1"; g.fillRect(0, 120, W, H - 120);
+    g.fillStyle = "#F3E9D8"; g.fillRect(0, 0, W, H); g.fillStyle = "#E8D9BF"; g.fillRect(0, 120, W, H - 120);
     // fan + wind
-    g.fillStyle = "#334155"; g.font = "700 15px system-ui"; g.textAlign = "center";
+    g.fillStyle = "#2B325D"; g.font = "700 15px system-ui"; g.textAlign = "center";
     g.fillText("Wind " + (s.wind === 0 ? "none" : (s.wind > 0 ? "→ " : "← ") + Math.abs(s.wind)), W/2, 40);
     var fx = s.wind >= 0 ? 40 : W - 40; g.font = "34px system-ui"; g.fillText("🌀", fx, 90);
     // the bin's dark mouth, then the ball, then the bin's front - so a
     // ball that goes in really drops inside it
-    g.fillStyle = "#1e293b"; g.beginPath(); g.ellipse(binX, binY - 30, binW/2, 10, 0, 0, Math.PI * 2); g.fill();
+    g.fillStyle = "#1B203E"; g.beginPath(); g.ellipse(binX, binY - 30, binW/2, 10, 0, 0, Math.PI * 2); g.fill();
     var r = 16 - b.z * 8;
-    function ball(){ g.fillStyle = "#f8fafc"; g.strokeStyle = "#94a3b8"; g.lineWidth = 2; g.beginPath(); g.arc(b.x, b.y, r, 0, Math.PI * 2); g.fill(); g.stroke();
+    function ball(){ g.fillStyle = "#FDFBF7"; g.strokeStyle = "#878FC5"; g.lineWidth = 2; g.beginPath(); g.arc(b.x, b.y, r, 0, Math.PI * 2); g.fill(); g.stroke();
       g.beginPath(); g.moveTo(b.x - r/2, b.y - r/3); g.lineTo(b.x + r/3, b.y + r/4); g.stroke(); }
     if (b.inBin) ball();
-    g.fillStyle = "#475569"; g.beginPath(); g.moveTo(binX - binW/2, binY - 30); g.lineTo(binX + binW/2, binY - 30); g.lineTo(binX + binW/2 - 10, binY + 40); g.lineTo(binX - binW/2 + 10, binY + 40); g.closePath(); g.fill();
-    g.strokeStyle = "#334155"; g.lineWidth = 2;
+    g.fillStyle = "#394277"; g.beginPath(); g.moveTo(binX - binW/2, binY - 30); g.lineTo(binX + binW/2, binY - 30); g.lineTo(binX + binW/2 - 10, binY + 40); g.lineTo(binX - binW/2 + 10, binY + 40); g.closePath(); g.fill();
+    g.strokeStyle = "#2B325D"; g.lineWidth = 2;
     for (var sl = -1; sl <= 1; sl++) { g.beginPath(); g.moveTo(binX + sl * 16, binY - 24); g.lineTo(binX + sl * 13, binY + 34); g.stroke(); }
     if (!b.inBin) ball();
     if (s.drag) { g.strokeStyle = "rgba(15,23,42,.5)"; g.setLineDash([6, 6]); g.beginPath(); g.moveTo(s.drag.x0, s.drag.y0); g.lineTo(s.drag.x, s.drag.y); g.stroke(); g.setLineDash([]); }
-    if (s.msg) text(s.msg, H/2, 34, "#0f172a");
-    else if (!b.fly && !score && !s.streak) text("Flick the ball up at the bin", H/2, 20, "#334155");
+    if (s.msg) text(s.msg, H/2, 34, "#101329");
+    else if (!b.fly && !score && !s.streak) text("Flick the ball up at the bin", H/2, 20, "#2B325D");
   }
 };
 
 /* ===================== Penalty Shootout =====================
    Pick a corner and shoot. The keeper remembers where you usually go,
    so mix it up. Five shots a round. */
-var pen = { id:"penalty", name:"Penalty Shootout", icon:"⚽", bg:"#15803d", sub:"The keeper learns your favourite corner",
+var pen = { id:"penalty", name:"Penalty Shootout", icon:"⚽", bg:"#24715A", sub:"The keeper learns your favourite corner",
   help:"Click or tap where you want to shoot - or press 1 to 6 (top row 1-3, bottom row 4-6). 5 shots a round.",
   start:function(){ this.counts = [0,0,0,0,0,0]; this.shots = 0; this.goals = 0; this.anim = null; setScore(0); },
   shoot:function(spot){ if (this.anim) return; if (this.shots >= 5) { this.start(); return; }
@@ -610,9 +611,9 @@ var pen = { id:"penalty", name:"Penalty Shootout", icon:"⚽", bg:"#15803d", sub
   key:function(k){ if (k >= "1" && k <= "6") { this.shoot(Number(k) - 1); return true; } if (k === " " && this.shots >= 5) { this.start(); return true; } },
   step:function(){
     var s = this, gx = 60, gy = 110, gw = 360, gh = 180, a = s.anim;
-    g.fillStyle = "#16a34a"; g.fillRect(0, 0, W, H);
-    for (var i = 0; i < 8; i++) { g.fillStyle = i % 2 ? "#15803d" : "#16a34a"; g.fillRect(0, 300 + i * 34, W, 34); }
-    g.fillStyle = "#e2e8f0"; g.fillRect(gx - 8, gy - 8, gw + 16, 8); g.fillRect(gx - 8, gy - 8, 8, gh + 8); g.fillRect(gx + gw, gy - 8, 8, gh + 8);
+    g.fillStyle = "#2C8D70"; g.fillRect(0, 0, W, H);
+    for (var i = 0; i < 8; i++) { g.fillStyle = i % 2 ? "#24715A" : "#2C8D70"; g.fillRect(0, 300 + i * 34, W, 34); }
+    g.fillStyle = "#DFE1F3"; g.fillRect(gx - 8, gy - 8, gw + 16, 8); g.fillRect(gx - 8, gy - 8, 8, gh + 8); g.fillRect(gx + gw, gy - 8, 8, gh + 8);
     g.strokeStyle = "rgba(255,255,255,.35)"; g.lineWidth = 1;
     for (var x = gx; x <= gx + gw; x += 20) { g.beginPath(); g.moveTo(x, gy); g.lineTo(x, gy + gh); g.stroke(); }
     for (var y = gy; y <= gy + gh; y += 20) { g.beginPath(); g.moveTo(gx, y); g.lineTo(gx + gw, y); g.stroke(); }
@@ -622,21 +623,21 @@ var pen = { id:"penalty", name:"Penalty Shootout", icon:"⚽", bg:"#15803d", sub
     // keeper
     var kx = gx + gw/2, ky = gy + gh - 50, f = a ? Math.min(1, a.t / 25) : 0;
     if (a) { var tx = gx + (a.guess % 3 + .5) * gw/3, ty = gy + (Math.floor(a.guess / 3) + .5) * gh/2 - 20; kx += (tx - kx) * f; ky += (ty - ky) * f; }
-    g.fillStyle = "#f59e0b"; g.fillRect(kx - 22, ky, 44, 50); g.fillStyle = "#fde68a"; g.beginPath(); g.arc(kx, ky - 12, 13, 0, Math.PI * 2); g.fill();
+    g.fillStyle = "#E6941A"; g.fillRect(kx - 22, ky, 44, 50); g.fillStyle = "#F3CD94"; g.beginPath(); g.arc(kx, ky - 12, 13, 0, Math.PI * 2); g.fill();
     if (a && f > 0.1) {
       // arms stretched towards where the keeper is diving
       var ax = (a.guess % 3) - 1, ay = Math.floor(a.guess / 3) ? 1 : -1;
-      g.strokeStyle = "#f59e0b"; g.lineWidth = 9; g.lineCap = "round";
+      g.strokeStyle = "#E6941A"; g.lineWidth = 9; g.lineCap = "round";
       g.beginPath(); g.moveTo(kx - 14, ky + 8); g.lineTo(kx - 14 + (ax * 34 - 10) * f, ky + 8 + (ay * 26 - 18) * f); g.stroke();
       g.beginPath(); g.moveTo(kx + 14, ky + 8); g.lineTo(kx + 14 + (ax * 34 + 10) * f, ky + 8 + (ay * 26 - 18) * f); g.stroke();
       g.fillStyle = "#fff"; g.beginPath(); g.arc(kx - 14 + (ax * 34 - 10) * f, ky + 8 + (ay * 26 - 18) * f, 5, 0, 6.28); g.arc(kx + 14 + (ax * 34 + 10) * f, ky + 8 + (ay * 26 - 18) * f, 5, 0, 6.28); g.fill();
-    } else { g.fillStyle = "#f59e0b"; g.fillRect(kx - 40, ky + 4, 18, 10); g.fillRect(kx + 22, ky + 4, 18, 10); }
+    } else { g.fillStyle = "#E6941A"; g.fillRect(kx - 40, ky + 4, 18, 10); g.fillRect(kx + 22, ky + 4, 18, 10); }
     // ball
     var bx = W/2, by = H - 90, br = 16;
     if (a) { var sx = gx + (a.spot % 3 + .5) * gw/3, sy = gy + (Math.floor(a.spot / 3) + .5) * gh/2; bx += (sx - bx) * f; by += (sy - by) * f; br = 16 - 6 * f; a.t++; }
     g.fillStyle = "#fff"; g.beginPath(); g.arc(bx, by, br, 0, Math.PI * 2); g.fill(); g.fillStyle = "#111"; g.beginPath(); g.arc(bx, by, br * .35, 0, Math.PI * 2); g.fill();
     g.fillStyle = "#fff"; g.font = "700 16px system-ui"; g.textAlign = "left"; g.fillText("Shot " + Math.min(5, s.shots + (a ? 0 : 1)) + " of 5   Goals " + s.goals, 12, 26);
-    if (a && a.t > 25) text(a.saved ? "Saved!" : "GOAL!", H - 30, 34, a.saved ? "#fde68a" : "#fff");
+    if (a && a.t > 25) text(a.saved ? "Saved!" : "GOAL!", H - 30, 34, a.saved ? "#F3CD94" : "#fff");
     if (a && a.t > 70) s.anim = null;
     if (!a && s.shots >= 5) overlay([s.goals + " out of 5" + (s.goals === 5 ? " - perfect!" : ""), "Tap or press Space for another round"]);
   }
@@ -656,7 +657,7 @@ var picks = document.getElementById("picks");
 (function(){
   var a = document.createElement("a"); a.className = "pick"; a.href = "rush.html"; a.style.textDecoration = "none"; a.style.color = "inherit";
   if (window.LaunchpadApp && window.LaunchpadApp.openGame) a.addEventListener("click", function(e){ e.preventDefault(); window.LaunchpadApp.openGame("rush"); });
-  var ic = document.createElement("span"); ic.className = "ic"; ic.style.background = "linear-gradient(135deg,#f59e0b,#ec4899,#6366f1)"; ic.textContent = "🚀";
+  var ic = document.createElement("span"); ic.className = "ic"; ic.style.background = "linear-gradient(135deg,#E6941A,#C272BA,#7C88D8)"; ic.textContent = "🚀";
   var n = document.createElement("b"); n.textContent = "Rocket Rush ✨ New";
   var sm = document.createElement("small"); sm.textContent = "Hold to fly - dodge zappers, grab stars and power-ups";
   var e = document.createElement("em"); var best = read("hl.arc.rush", 0); e.textContent = best ? "Your best: " + best : "30 min free a day, then 5p per half hour";
